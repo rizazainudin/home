@@ -1118,6 +1118,26 @@ strong { color: var(--accent-light); font-weight: 600; }
 
 .cert-verify:hover { color: var(--accent); }
 
+#learning [hidden] { display: none; }
+
+#courseFilters { margin: 24px 0; }
+
+#courseGrid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+  overflow-wrap: anywhere;
+}
+
+#courseToggle {
+  display: flex;
+  margin: 24px auto 0;
+}
+
+@media (max-width: 480px) {
+  #courseFilters .filter-btn { padding: 10px 12px; }
+  #courseGrid .cert-card { flex-wrap: wrap; gap: 10px; }
+  #courseGrid .cert-verify { width: 100%; padding-left: 56px; }
+}
+
 /* ══════════════════════════════════════════
    Contact
    ══════════════════════════════════════════ */

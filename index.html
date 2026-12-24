@@ -835,9 +835,34 @@
     <div class="container">
       <div class="section-label">Completed Training</div>
       <h2 class="section-title">Courses &amp; Training</h2>
-      <div class="certs-grid">
+      <div class="filter-bar" id="courseFilters" role="group" aria-label="Filter courses by theme" hidden>
+        <button type="button" class="filter-btn" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="ai">AI &amp; Generative AI</button>
+        <button type="button" class="filter-btn" data-filter="data">Data &amp; BI</button>
+        <button type="button" class="filter-btn" data-filter="security">Cybersecurity</button>
+        <button type="button" class="filter-btn" data-filter="transformation">Digital Transformation &amp; Project Management</button>
+      </div>
+      <div class="certs-grid" id="courseGrid">
 
-        <div class="cert-card fade-up">
+        <div class="cert-card fade-up" data-category="security">
+          <div class="cert-icon"><i class="fas fa-medal"></i></div>
+          <div class="cert-info">
+            <span class="cert-code">Coursera</span>
+            <h3 class="cert-title">Google Cybersecurity Professional Certificate (v.2)</h3>
+          </div>
+          <a href="https://www.credly.com/badges/2ebfe0e8-c672-4cfa-82fd-765018a7329f/public_url" target="_blank" rel="noopener" class="cert-verify">Badge <i class="fas fa-external-link-alt"></i></a>
+        </div>
+
+        <div class="cert-card fade-up" data-category="security">
+          <div class="cert-icon"><i class="fas fa-user-shield"></i></div>
+          <div class="cert-info">
+            <span class="cert-code">Coursera</span>
+            <h3 class="cert-title">Google Cybersecurity</h3>
+          </div>
+          <a href="https://coursera.org/share/7bc908ff1d6e08c263cafe2bdadfb129" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
+        </div>
+
+        <div class="cert-card fade-up" data-category="security">
           <div class="cert-icon"><i class="fas fa-shield-halved"></i></div>
           <div class="cert-info">
             <span class="cert-code">Coursera</span>
@@ -846,7 +871,7 @@
           <a href="https://coursera.org/share/8c5dceb5ead56565c6d724966f47aa26" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-1">
+        <div class="cert-card fade-up delay-1" data-category="security">
           <div class="cert-icon"><i class="fas fa-file-shield"></i></div>
           <div class="cert-info">
             <span class="cert-code">Coursera</span>
@@ -855,7 +880,7 @@
           <a href="https://coursera.org/share/bafdcb1991ae484e0de6584505074537" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-2">
+        <div class="cert-card fade-up delay-2" data-category="security">
           <div class="cert-icon"><i class="fas fa-ethernet"></i></div>
           <div class="cert-info">
             <span class="cert-code">Coursera</span>
@@ -864,7 +889,61 @@
           <a href="https://coursera.org/share/a2b56d7fbe64d34c8cb112efde23131b" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up">
+        <div class="cert-card fade-up delay-1" data-category="security">
+          <div class="cert-icon"><i class="fab fa-linux"></i></div>
+          <div class="cert-info">
+            <span class="cert-code">Coursera</span>
+            <h3 class="cert-title">Tools of the Trade: Linux and SQL</h3>
+          </div>
+          <a href="https://coursera.org/share/d9189bd5e0ed4f2d4961ffa6702368ed" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
+        </div>
+
+        <div class="cert-card fade-up delay-2" data-category="security">
+          <div class="cert-icon"><i class="fas fa-bug"></i></div>
+          <div class="cert-info">
+            <span class="cert-code">Coursera</span>
+            <h3 class="cert-title">Assets, Threats, and Vulnerabilities</h3>
+          </div>
+          <a href="https://coursera.org/share/00feff13de992c054c27c4828c2fea0c" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
+        </div>
+
+        <div class="cert-card fade-up" data-category="security">
+          <div class="cert-icon"><i class="fas fa-bell"></i></div>
+          <div class="cert-info">
+            <span class="cert-code">Coursera</span>
+            <h3 class="cert-title">Sound the Alarm: Detection and Response</h3>
+          </div>
+          <a href="https://coursera.org/share/9340a39e8eafaf19763e1c3c9e60c0c2" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
+        </div>
+
+        <div class="cert-card fade-up delay-1" data-category="security">
+          <div class="cert-icon"><i class="fab fa-python"></i></div>
+          <div class="cert-info">
+            <span class="cert-code">Coursera</span>
+            <h3 class="cert-title">Automate Cybersecurity Tasks with Python</h3>
+          </div>
+          <a href="https://coursera.org/share/a14e12448096a30655f03d2a99212681" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
+        </div>
+
+        <div class="cert-card fade-up delay-2" data-category="security">
+          <div class="cert-icon"><i class="fas fa-briefcase"></i></div>
+          <div class="cert-info">
+            <span class="cert-code">Coursera</span>
+            <h3 class="cert-title">Put It to Work: Prepare for Cybersecurity Jobs</h3>
+          </div>
+          <a href="https://coursera.org/share/d69256592d62e5011fca293b51792aa4" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
+        </div>
+
+        <div class="cert-card fade-up" data-category="security">
+          <div class="cert-icon"><i class="fas fa-magnifying-glass"></i></div>
+          <div class="cert-info">
+            <span class="cert-code">Coursera</span>
+            <h3 class="cert-title">Accelerate Your Job Search with AI</h3>
+          </div>
+          <a href="https://coursera.org/share/e866c5c0d176ca6e30c0d6270e2bdcce" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
+        </div>
+
+        <div class="cert-card fade-up" data-category="transformation">
           <div class="cert-icon"><i class="fas fa-list-check"></i></div>
           <div class="cert-info">
             <span class="cert-code">Coursera</span>
@@ -873,7 +952,7 @@
           <a href="https://coursera.org/share/ab1fc062c05497c67db27b851be16d17" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-1">
+        <div class="cert-card fade-up delay-1" data-category="transformation">
           <div class="cert-icon"><i class="fas fa-arrow-trend-up"></i></div>
           <div class="cert-info">
             <span class="cert-code">Coursera</span>
@@ -882,7 +961,7 @@
           <a href="https://coursera.org/share/f4946015c7cde9e4f5560ce7c4d43ee9" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up">
+        <div class="cert-card fade-up" data-category="ai">
           <div class="cert-icon"><i class="fas fa-microchip"></i></div>
           <div class="cert-info">
             <span class="cert-code">Microsoft</span>
@@ -891,7 +970,7 @@
           <a href="https://www.credly.com/badges/88e50c70-80eb-473a-9d0c-eaa55846aa77/" target="_blank" rel="noopener" class="cert-verify">Badge <i class="fas fa-external-link-alt"></i></a>
         </div>
         
-        <div class="cert-card fade-up delay-2">
+        <div class="cert-card fade-up delay-2" data-category="ai">
           <div class="cert-icon"><i class="fas fa-laptop-code"></i></div>
           <div class="cert-info">
             <span class="cert-code">Anthropic</span>
@@ -900,7 +979,7 @@
           <a href="https://verify.skilljar.com/c/w7b2b5mdyxcr" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-1">
+        <div class="cert-card fade-up delay-1" data-category="ai">
           <div class="cert-icon"><i class="fas fa-terminal"></i></div>
           <div class="cert-info">
             <span class="cert-code">Anthropic</span>
@@ -909,7 +988,7 @@
           <a href="https://verify.skilljar.com/c/vxgod2r5gsba" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up">
+        <div class="cert-card fade-up" data-category="ai">
           <div class="cert-icon"><i class="fas fa-layer-group"></i></div>
           <div class="cert-info">
             <span class="cert-code">Anthropic</span>
@@ -918,7 +997,7 @@
           <a href="https://verify.skilljar.com/c/77mj7a2bpwaf" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up">
+        <div class="cert-card fade-up" data-category="ai">
           <div class="cert-icon"><i class="fas fa-comments"></i></div>
           <div class="cert-info">
             <span class="cert-code">Anthropic</span>
@@ -927,7 +1006,7 @@
           <a href="https://verify.skilljar.com/c/e6cfzufejq9b" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-1">
+        <div class="cert-card fade-up delay-1" data-category="ai">
           <div class="cert-icon"><i class="fas fa-lightbulb"></i></div>
           <div class="cert-info">
             <span class="cert-code">Anthropic</span>
@@ -936,7 +1015,7 @@
           <a href="https://verify.skilljar.com/c/povhxmoaxhke" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-2">
+        <div class="cert-card fade-up delay-2" data-category="ai">
           <div class="cert-icon"><i class="fas fa-network-wired"></i></div>
           <div class="cert-info">
             <span class="cert-code">Anthropic</span>
@@ -945,7 +1024,7 @@
           <a href="https://verify.skilljar.com/c/tovhkvqqgfzb" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-1">
+        <div class="cert-card fade-up delay-1" data-category="ai">
           <div class="cert-icon"><i class="fas fa-people-group"></i></div>
           <div class="cert-info">
             <span class="cert-code">Anthropic</span>
@@ -954,7 +1033,7 @@
           <a href="https://verify.skilljar.com/c/yj7da69bms2m" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-2">
+        <div class="cert-card fade-up delay-2" data-category="ai">
           <div class="cert-icon"><i class="fas fa-scale-balanced"></i></div>
           <div class="cert-info">
             <span class="cert-code">Anthropic</span>
@@ -963,7 +1042,7 @@
           <a href="https://verify.skilljar.com/c/7bwr3i6uihx5" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up">
+        <div class="cert-card fade-up" data-category="data">
           <div class="cert-icon"><i class="fas fa-flask"></i></div>
           <div class="cert-info">
             <span class="cert-code">Coursera</span>
@@ -972,7 +1051,7 @@
           <a href="https://coursera.org/share/8e96870e17c3db48802fcc06c0154029" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-1">
+        <div class="cert-card fade-up delay-1" data-category="data">
           <div class="cert-icon"><i class="fas fa-users-gear"></i></div>
           <div class="cert-info">
             <span class="cert-code">Coursera</span>
@@ -981,7 +1060,7 @@
           <a href="https://coursera.org/share/772ade731497a7f3cedbfb3ece03b053" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-2">
+        <div class="cert-card fade-up delay-2" data-category="data">
           <div class="cert-icon"><i class="fas fa-coins"></i></div>
           <div class="cert-info">
             <span class="cert-code">Coursera</span>
@@ -990,7 +1069,7 @@
           <a href="https://coursera.org/share/2fcd323f64dbf0c6eb4fa359ce4264ec" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up">
+        <div class="cert-card fade-up" data-category="data">
           <div class="cert-icon"><i class="fas fa-file-excel"></i></div>
           <div class="cert-info">
             <span class="cert-code">Udemy</span>
@@ -999,7 +1078,7 @@
           <a href="https://www.udemy.com/certificate/UC-e3f76d98-25ee-4408-a9b9-780fe17f2d43/" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-1">
+        <div class="cert-card fade-up delay-1" data-category="data">
           <div class="cert-icon"><i class="fas fa-database"></i></div>
           <div class="cert-info">
             <span class="cert-code">Udemy</span>
@@ -1008,7 +1087,7 @@
           <a href="https://www.udemy.com/certificate/UC-ff210cf8-852d-4928-a2cb-d530a518c041/" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-2">
+        <div class="cert-card fade-up delay-2" data-category="data">
           <div class="cert-icon"><i class="fas fa-chart-area"></i></div>
           <div class="cert-info">
             <span class="cert-code">Udemy</span>
@@ -1017,7 +1096,7 @@
           <a href="https://www.udemy.com/certificate/UC-7eae3d03-fa56-4eb5-ad17-72fe7255c5c8/" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up">
+        <div class="cert-card fade-up" data-category="data">
           <div class="cert-icon"><i class="fas fa-chart-pie"></i></div>
           <div class="cert-info">
             <span class="cert-code">Udemy</span>
@@ -1026,7 +1105,7 @@
           <a href="https://www.udemy.com/certificate/UC-8a6c6837-73b3-47db-8d2e-bea232ab6f57/" target="_blank" rel="noopener" class="cert-verify">Certificate <i class="fas fa-external-link-alt"></i></a>
         </div>
 
-        <div class="cert-card fade-up delay-1">
+        <div class="cert-card fade-up delay-1" data-category="data">
           <div class="cert-icon"><i class="fas fa-diagram-project"></i></div>
           <div class="cert-info">
             <span class="cert-code">Udemy</span>
@@ -1036,6 +1115,7 @@
         </div>
 
       </div>
+      <button type="button" class="btn btn-outline" id="courseToggle" aria-controls="courseGrid" hidden>View all courses</button>
     </div>
   </section>
 

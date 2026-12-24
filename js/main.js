@@ -107,6 +107,52 @@ function initFilter(filterBarId, gridId) {
 initFilter('autoFilters', 'automationGrid');
 initFilter('analyticsFilters', 'analyticsGrid');
 
+function initCourseFilters() {
+  const bar = document.getElementById('courseFilters');
+  const buttons = bar.querySelectorAll('button');
+  const courses = document.querySelectorAll('#courseGrid .cert-card');
+  const toggle = document.getElementById('courseToggle');
+  const previewSize = 6;
+
+  function showCourses(theme, expanded = false) {
+    const showAll = theme === 'all';
+    buttons.forEach(button => {
+      const selected = button.dataset.filter === theme;
+      button.classList.toggle('active', selected);
+      button.setAttribute('aria-pressed', String(selected));
+    });
+    courses.forEach((course, index) => {
+      course.hidden = showAll
+        ? !expanded && index >= previewSize
+        : course.dataset.category !== theme;
+    });
+    toggle.hidden = !showAll || courses.length <= previewSize;
+    toggle.setAttribute('aria-expanded', String(expanded));
+    toggle.textContent = expanded ? 'Show fewer courses' : 'View all courses';
+  }
+
+  buttons.forEach(button => {
+    const theme = button.dataset.filter;
+    const count = Array.from(courses).filter(course =>
+      theme === 'all' || course.dataset.category === theme
+    ).length;
+    button.hidden = count === 0;
+    button.append(` (${count})`);
+    button.addEventListener('click', () => showCourses(theme));
+  });
+
+  toggle.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    showCourses('all', !expanded);
+    if (expanded) bar.scrollIntoView({ block: 'center' });
+  });
+
+  showCourses('all');
+  bar.hidden = false;
+}
+
+initCourseFilters();
+
 /* ──────────────────────────────────
    Smooth scroll offset for fixed nav
    ────────────────────────────────── */
